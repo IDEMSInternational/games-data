@@ -4,7 +4,10 @@
       "id": "rectangles",
       "name": "Rectangles",
       "summary": "Divide the grid into rectangles, each holding one number: its area.",
-      "stores": { "android": "", "ios": "" }
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=international.idems.games.rectangles",
+        "ios": "https://apps.apple.com/app/id6831248822"
+      }
     },
     {
       "id": "slanted",
