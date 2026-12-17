@@ -13,7 +13,10 @@
       "id": "slanted",
       "name": "Slanted",
       "summary": "Draw a diagonal in every square, touching each number that many times, without loops.",
-      "stores": { "android": "", "ios": "" }
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=international.idems.games.slanted",
+        "ios": "https://apps.apple.com/app/id6831625346"
+      }
     },
     {
       "id": "lightup",

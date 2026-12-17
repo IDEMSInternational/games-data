@@ -1,6 +1,18 @@
 {
   "announcements": [
     {
+      "id": "slanted-launch",
+      "date": "2026-12-17",
+      "until": "2027-02-17",
+      "about": "slanted",
+      "title": "New game: Slanted",
+      "text": "Slanted is out! Draw a diagonal in every square so each number is touched by that many lines, without making any loops. Free, with no ads, a new daily puzzle every day and a tutorial to get you started.",
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=international.idems.games.slanted",
+        "ios": "https://apps.apple.com/app/id6831625346"
+      }
+    },
+    {
       "id": "test-2026-11-03",
       "date": "2026-11-03",
       "until": "2026-11-04",
